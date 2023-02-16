@@ -1,4 +1,4 @@
-# markdown-articles wiki!
+# Markdown Articles
 
 ホームページに載せるためのマークダウン記事を置いておくリポジトリです。
 
