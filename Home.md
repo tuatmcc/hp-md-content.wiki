@@ -1,4 +1,4 @@
-## Welcome to the markdown-articles wiki!
+# markdown-articles wiki!
 
 ホームページに載せるためのマークダウン記事を置いておくリポジトリです。
 
