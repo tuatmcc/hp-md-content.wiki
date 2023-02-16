@@ -1,8 +1,8 @@
-# Welcome to the markdown-articles wiki!
+## Welcome to the markdown-articles wiki!
 
 ホームページに載せるためのマークダウン記事を置いておくリポジトリです。
 
-# How to use
+## How to use
 
 **`git clone`せずに、ブラウザ・モバイルアプリ上で使用してください！**
 
